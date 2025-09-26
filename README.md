@@ -1,17 +1,15 @@
-# 🔢 Calculatrice Web
+# Calculatrice Web
 
-Une calculatrice simple réalisée en **HTML, CSS, JavaScript**.
+Une calculatrice simple et interactive réalisée en HTML, CSS et JavaScript.  
+Ce projet fait partie de mes exercices pratiques pour apprendre à utiliser GitHub et publier des projets en ligne.
 
-## 🚀 Fonctionnalités
-- Addition, Soustraction, Multiplication, Division
-- Effacer (`C`) et Calculer (`=`)
-- Responsive et moderne
 
-## 💡 Démo
-(Ouvre `index.html` dans ton navigateur)
+# Fonctionnalités
+- Addition ➕, Soustraction ➖, Multiplication ✖️, Division ➗  
+- Effacer (`C`) et Calculer (`=`)  
+- Responsive (s’adapte aux écrans mobiles)  
+- Design simple et moderne 
 
-## 📌 Comment lancer
-```bash
-git clone https://github.com/TON-USERNAME/calculatrice.git
-cd calculatrice
-open index.html
+# Démo en ligne
+👉 [Voir la Calculatrice en direct](https://naomie-r.github.io/Calculatrice-/)
+
